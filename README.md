@@ -133,6 +133,10 @@ The runs in the paper used **266 tasks: 109 HumanEval+, 157 MBPP+** (of 542 prob
 
 - The raw `cp_results/` folder of the v9 run (`results.json`, per-document score CSVs, the full figure set). Every number the paper prints is in `results/synthetic/paper_inputs/`.
 
+## License
+
+The code and results in this repository are released under the MIT License (see `LICENSE`). `data/evalplus_tasks.json.gz` is derived from the EvalPlus releases ([HumanEval+](https://github.com/evalplus/humanevalplus_release), [MBPP+](https://github.com/evalplus/mbppplus_release)), which are licensed under the Apache License 2.0; that file remains subject to their license.
+
 ## Requirements
 
 See `requirements.txt`. Colab provides most of these; the main notebook installs `peft` and `accelerate` itself.
