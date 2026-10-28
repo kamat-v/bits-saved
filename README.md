@@ -140,3 +140,7 @@ The code and results in this repository are released under the MIT License (see 
 ## Requirements
 
 See `requirements.txt`. Colab provides most of these; the main notebook installs `peft` and `accelerate` itself.
+
+## Citation
+
+To be added after de-anonymisation.
