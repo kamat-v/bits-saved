@@ -1,6 +1,6 @@
 # Bits Saved
 
-Code and results for **"Bits Saved: LLM Agents Should Read by Compression Progress, Not Surprise"** (position paper, ICAART 2027 submission).
+Code and results for **"Bits Saved: LLM Agents Should Read by Compression Progress, Not Surprise"**. accepted as a position paper at the 19th International Conference on Agents and Artificial Intelligence (ICAART 2027).
 
 The paper argues that an LLM agent should score a candidate document by the bits it saves when the model re-encodes a *sealed* part of the agent's history — history that was never given to the process that produced the candidate. This repo contains the notebooks that run every experiment and the result files the paper reads its numbers, tables and figures from.
 
@@ -143,4 +143,16 @@ See `requirements.txt`. Colab provides most of these; the main notebook installs
 
 ## Citation
 
-To be added after de-anonymisation.
+If you use this code or the benchmarks, please cite:
+
+```bibtex
+@inproceedings{kkk2027diagnostic,
+  title     = {Bits Saved: LLM Agents Should Read by Compression Progress, Not Surprise},
+  author    = {Kamath, Uday and Keenan, Kevin and Kamat, Vikram},
+  booktitle = {Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART)},
+  publisher = {SciTePress},
+  year      = {2027}
+}
+```
+
+Page numbers and DOI will be added once the proceedings are published.
