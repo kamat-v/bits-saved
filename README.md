@@ -146,7 +146,7 @@ See `requirements.txt`. Colab provides most of these; the main notebook installs
 If you use this code or the benchmarks, please cite:
 
 ```bibtex
-@inproceedings{kkk2027diagnostic,
+@inproceedings{kkk2027bitssaved,
   title     = {Bits Saved: LLM Agents Should Read by Compression Progress, Not Surprise},
   author    = {Kamath, Uday and Keenan, Kevin and Kamat, Vikram},
   booktitle = {Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART)},
